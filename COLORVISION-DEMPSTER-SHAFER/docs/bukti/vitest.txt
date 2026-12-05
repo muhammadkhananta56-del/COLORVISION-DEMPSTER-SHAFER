@@ -1,0 +1,63 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/claude/colorvision[39m
+
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mpengamat normal: 17 pelat (kontrol + 16 skrining), kesimpulan Normal kuat, tanpa pelat klasifikasi[33m 311[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mpengamat deutan: E1 positif + E2 pola deutan, Bel(D)=0,70, K=0, hitungan eksak = program[32m 292[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mpengamat protan: Bel(P)=0,70[32m 278[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mE2 tidak konklusif -> hanya E1: kesimpulan RG (Bel{P,D}=0,925)[33m 413[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mbatas kriteria Birch: 2 kesalahan lulus, 3 kesalahan gagal[33m 701[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mpelat kontrol gagal -> INVALID dan berhenti segera[32m 15[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mmenolak urutan pelat salah, jawaban di luar pilihan, jawaban ganda, dan menjawab setelah selesai[32m 37[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mgetFlow tidak membocorkan jawaban benar ke klien[32m 6[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mvalidasi input pendaftaran[32m 3[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mdaftar, pencarian, ringkasan riwayat, dan penghapusan[32m 45[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mfinalize ulang memakai knowledge base terkini (hasil snapshot tersimpan)[33m 379[2mms[22m[39m
+ [32m✓[39m tests/flow.test.ts[2m > [22malur pemeriksaan end-to-end (service + DB)[2m > [22mrunInference murni: tanpa jawaban -> belum konklusif[32m 2[2mms[22m[39m
+ [32m✓[39m tests/auth.test.ts[2m > [22mautentikasi admin[2m > [22mlogin benar/salah/tak dikenal; hash bcrypt tersimpan (bukan teks biasa)[32m 286[2mms[22m[39m
+ [32m✓[39m tests/auth.test.ts[2m > [22mautentikasi admin[2m > [22msesi JWT: valid, kedaluwarsa, dirusak, algoritma/secret lain ditolak[32m 8[2mms[22m[39m
+ [32m✓[39m tests/auth.test.ts[2m > [22mautentikasi admin[2m > [22mpembatas percobaan: 5 gagal -> terkunci 10 menit, lalu pulih[32m 1[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mCRUD kategori[2m > [22mcreate, update, duplikat ditolak, hapus[32m 52[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mCRUD kategori[2m > [22mkategori yang dipakai aturan tidak boleh dihapus/diganti kodenya[32m 4[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mCRUD evidence & reliabilitas BPA[2m > [22mreliabilitas dihitung server dari sensitivitas/spesifisitas (Youden) dan akurasi[32m 19[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mCRUD evidence & reliabilitas BPA[2m > [22mmenolak data tak cukup, referensi tak dikenal, LITERATURE tanpa referensi, nilai di luar 0–1[32m 13[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mCRUD aturan & bobot mengubah hasil inferensi[2m > [22mvalidasi himpunan fokal, batas kesalahan, dan efek bobot pada BPA[32m 54[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mpelat & pengaturan[2m > [22mnonaktifkan pelat dan jaga jawaban normal ∈ pilihan[32m 8[2mms[22m[39m
+ [32m✓[39m tests/admin.test.ts[2m > [22mpelat & pengaturan[2m > [22mambang keputusan tervalidasi[32m 9[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mgenerator pelat[2m > [22mdeterministik untuk seed sama, berbeda untuk seed lain[32m 240[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mgenerator pelat[2m > [22mSVG aman: tanpa script/teks/atribut yang membocorkan jawaban; ukuran wajar; >500 titik[32m 88[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mgenerator pelat[2m > [22mangka terbentuk: ada titik figur cukup banyak, dan tidak ada tumpang tindih[32m 129[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mgenerator pelat[2m > [22msemua digit 0–9 tersedia & semua spesifikasi pelat memakai digit yang didukung[32m 2[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22msimulasi defisiensi warna (Machado 2009)[2m > [22mputih tetap putih dan abu-abu netral tetap netral bagi semua pengamat[32m 1[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22msimulasi defisiensi warna (Machado 2009)[2m > [22mmerah murni runtuh ke kuning-gelap bagi protan (kehilangan sumbu merah-hijau)[32m 0[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mverifikasi desain pelat (d' pada pengamat tersimulasi)[2m > [22mfile hasil verifikasi menyatakan semua pelat lulus[32m 0[2mms[22m[39m
+ [32m✓[39m tests/plates.test.ts[2m > [22mverifikasi desain pelat (d' pada pengamat tersimulasi)[2m > [22mpelat skrining: normal melihat angka; protan/deutan tersimulasi tidak; luminans tidak membocorkan[32m 67[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mFrac (rasional eksak)[2m > [22mparse & aritmetika[32m 3[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mMass function[2m > [22mmenolak massa negatif, total ≠ 1, himpunan kosong/tak dikenal[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mMass function[2m > [22mmengakumulasi himpunan yang sama & Θ ekuivalen himpunan penuh[32m 0[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mAturan kombinasi Dempster[2m > [22mcontoh V1 dihitung tangan: K=0, m(D)=0,7[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mAturan kombinasi Dempster[2m > [22mnormalisasi: total hasil = 1 dan K = Σ irisan kosong[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mAturan kombinasi Dempster[2m > [22mkomutatif, asosiatif, dan identitas (massa vakum)[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mAturan kombinasi Dempster[2m > [22mkonflik total (K=1) memicu TotalConflictError[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mAturan kombinasi Dempster[2m > [22mcombineAll tanpa evidence ditolak[32m 0[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mBelief & Plausibility[2m > [22mBel ≤ Pl, Bel(Θ)=Pl(Θ)=1, dan Pl(A)=1−Bel(¬A)[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mBelief & Plausibility[2m > [22mnilai terhitung tangan[32m 0[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV1: Dua evidence tanpa konflik (kasus aplikasi sederhana)[32m 2[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV2: Dua evidence dengan konflik parsial[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV3: Skenario nyata: E1 positif + E2 pola deutan (bobot seed)[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV4: Konflik tinggi: E1 negatif vs E2 pola deutan (hipotetis)[32m 10[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV5: Tiga evidence bertahap (untuk papan tulis)[32m 1[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV6: Counterexample Zadeh (konflik hampir total)[32m 0[2mms[22m[39m
+ [32m✓[39m tests/ds-engine.test.ts[2m > [22mKasus validasi (hitungan tangan vs rasional eksak vs program float)[2m > [22mV7: Konflik total (K = 1): kombinasi tidak terdefinisi[32m 0[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[32m47 passed[39m[22m[90m (47)[39m
+[2m   Start at [22m 09:50:52
+[2m   Duration [22m 9.01s[2m (tests 76%, import 18%, transform 6%)[22m
+
+[2m    Isolate [22m [33m5 workers spawned[39m[2m · ~124ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~495ms faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+exit=0

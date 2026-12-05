@@ -1,0 +1,252 @@
+{
+  "total": 49,
+  "passed": 49,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Landing 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Pelat demo termuat (gambar nyata)",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman /informasi 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman /pemeriksaan 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman /riwayat 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman /validasi 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman /mulai 200",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Form menolak input kosong (nama, jenis kelamin, persetujuan)",
+      "ok": true,
+      "extra": "Nama minimal 2 karakter | Umur minimal 3 tahun | Pilih jenis kelamin | Pilih riwayat keluarga | Anda harus menyetujui pernyataan skrining"
+    },
+    {
+      "name": "Form menolak umur < 3 dan mempertahankan isian",
+      "ok": true,
+      "extra": "Ani|2|Perempuan|ya"
+    },
+    {
+      "name": "Pelat kontrol tampil pertama (progres 1)",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Tombol jawaban aktif setelah pelat termuat",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Selesai tes -> halaman analisis",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Hasil deutan: kesimpulan 'Deutan'",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Hasil deutan: Bel = 0.7000",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Detail DS: BPA, K, kombinasi, eksak 7/10 dan 111/400",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Hasil normal: 'Penglihatan warna normal' dan Bel 0.9250",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Pengamat normal hanya menjawab 17 pelat (tes adaptif)",
+      "ok": true,
+      "extra": "jawaban=17"
+    },
+    {
+      "name": "Kontrol gagal -> 'tidak valid'",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Riwayat memuat 3 kode pemeriksaan",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Buka hasil via kode",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Kode tak dikenal -> 404",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Halaman Validasi: semua 7 kasus sesuai",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Validasi memuat konflik total ditolak (V7) dan K=9999/10000 (V6)",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Admin tanpa login -> redirect ke /admin/login",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Login salah ditolak",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Login benar -> dashboard",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Cookie sesi HttpOnly + SameSite=Lax",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "CRUD: tambah kategori",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "CRUD: hapus kategori",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Kategori yang dipakai aturan tidak bisa dihapus",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "CRUD evidence: r dihitung ulang = 0.48 (Se+Sp-1)",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Validasi server menolak sensitivitas > 1",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Parameter dikembalikan: r = 0.925",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "CRUD aturan: bobot diubah 0.5",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Admin pelat menampilkan 21 pelat",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Pengaturan: ambang tidak konsisten ditolak",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Manajemen pemeriksaan memuat 3 data",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Pencarian pemeriksaan",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Hitung ulang pemeriksaan",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Hapus pemeriksaan",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Setelah logout /admin diproteksi lagi",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Cookie palsu ditolak",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /informasi",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /hasil/…",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /hasil/…/perhitungan",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /validasi",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Mobile 375px tanpa scroll horizontal halaman: /mulai",
+      "ok": true,
+      "extra": "lebih=0px"
+    },
+    {
+      "name": "Tidak ada error konsol browser",
+      "ok": true,
+      "extra": ""
+    }
+  ]
+}

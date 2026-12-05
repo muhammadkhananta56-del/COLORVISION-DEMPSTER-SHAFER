@@ -1,0 +1,51 @@
+PASS  Landing 200
+PASS  Pelat demo termuat (gambar nyata)
+PASS  Halaman /informasi 200
+PASS  Halaman /pemeriksaan 200
+PASS  Halaman /riwayat 200
+PASS  Halaman /validasi 200
+PASS  Halaman /mulai 200
+PASS  Form menolak input kosong (nama, jenis kelamin, persetujuan)  — Nama minimal 2 karakter | Umur minimal 3 tahun | Pilih jenis kelamin | Pilih riwayat keluarga | Anda harus menyetujui pernyataan skrining
+PASS  Form menolak umur < 3 dan mempertahankan isian  — Ani|2|Perempuan|ya
+PASS  Pelat kontrol tampil pertama (progres 1)
+PASS  Tombol jawaban aktif setelah pelat termuat
+PASS  Selesai tes -> halaman analisis
+PASS  Hasil deutan: kesimpulan 'Deutan'
+PASS  Hasil deutan: Bel = 0.7000
+PASS  Detail DS: BPA, K, kombinasi, eksak 7/10 dan 111/400
+PASS  Hasil normal: 'Penglihatan warna normal' dan Bel 0.9250
+PASS  Pengamat normal hanya menjawab 17 pelat (tes adaptif)  — jawaban=17
+PASS  Kontrol gagal -> 'tidak valid'
+PASS  Riwayat memuat 3 kode pemeriksaan
+PASS  Buka hasil via kode
+PASS  Kode tak dikenal -> 404
+PASS  Halaman Validasi: semua 7 kasus sesuai
+PASS  Validasi memuat konflik total ditolak (V7) dan K=9999/10000 (V6)
+PASS  Admin tanpa login -> redirect ke /admin/login
+PASS  Login salah ditolak
+PASS  Login benar -> dashboard
+PASS  Cookie sesi HttpOnly + SameSite=Lax
+PASS  CRUD: tambah kategori
+PASS  CRUD: hapus kategori
+PASS  Kategori yang dipakai aturan tidak bisa dihapus
+PASS  CRUD evidence: r dihitung ulang = 0.48 (Se+Sp-1)
+PASS  Validasi server menolak sensitivitas > 1
+PASS  Parameter dikembalikan: r = 0.925
+PASS  CRUD aturan: bobot diubah 0.5
+PASS  Admin pelat menampilkan 21 pelat
+PASS  Pengaturan: ambang tidak konsisten ditolak
+PASS  Manajemen pemeriksaan memuat 3 data
+PASS  Pencarian pemeriksaan
+PASS  Hitung ulang pemeriksaan
+PASS  Hapus pemeriksaan
+PASS  Setelah logout /admin diproteksi lagi
+PASS  Cookie palsu ditolak
+PASS  Mobile 375px tanpa scroll horizontal halaman: /  — lebih=0px
+PASS  Mobile 375px tanpa scroll horizontal halaman: /informasi  — lebih=0px
+PASS  Mobile 375px tanpa scroll horizontal halaman: /hasil/…  — lebih=0px
+PASS  Mobile 375px tanpa scroll horizontal halaman: /hasil/…/perhitungan  — lebih=0px
+PASS  Mobile 375px tanpa scroll horizontal halaman: /validasi  — lebih=0px
+PASS  Mobile 375px tanpa scroll horizontal halaman: /mulai  — lebih=0px
+PASS  Tidak ada error konsol browser
+
+E2E: 49/49 lulus

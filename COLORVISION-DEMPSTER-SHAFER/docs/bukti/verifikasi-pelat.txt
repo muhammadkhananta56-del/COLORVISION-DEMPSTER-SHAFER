@@ -1,0 +1,27 @@
+┌─────────┬────────┬────────────┬────────┬────────┬────────┬───────────┬───────────┬───────────┬───────┬───────┐
+│ (index) │ kode   │ peran      │ normal │ protan │ deutan │ B.normal  │ B.protan  │ B.deutan  │ lum   │ lulus │
+├─────────┼────────┼────────────┼────────┼────────┼────────┼───────────┼───────────┼───────────┼───────┼───────┤
+│ 0       │ 'K-01' │ 'CONTROL'  │ 17.48  │ 16.75  │ 18.99  │ undefined │ undefined │ undefined │ 11.05 │ true  │
+│ 1       │ 'S-01' │ 'SCREEN'   │ 13.63  │ 1.5    │ 0.47   │ undefined │ undefined │ undefined │ 0.01  │ true  │
+│ 2       │ 'S-02' │ 'SCREEN'   │ 14.17  │ 1.58   │ 0.64   │ undefined │ undefined │ undefined │ 0.01  │ true  │
+│ 3       │ 'S-03' │ 'SCREEN'   │ 13.72  │ 1.59   │ 0.44   │ undefined │ undefined │ undefined │ 0.19  │ true  │
+│ 4       │ 'S-04' │ 'SCREEN'   │ 13.76  │ 1.33   │ 0.94   │ undefined │ undefined │ undefined │ 0.08  │ true  │
+│ 5       │ 'S-05' │ 'SCREEN'   │ 13.47  │ 1.41   │ 0.61   │ undefined │ undefined │ undefined │ 0.24  │ true  │
+│ 6       │ 'S-06' │ 'SCREEN'   │ 13.78  │ 1.64   │ 0.56   │ undefined │ undefined │ undefined │ 0.08  │ true  │
+│ 7       │ 'S-07' │ 'SCREEN'   │ 13.84  │ 1.54   │ 0.42   │ undefined │ undefined │ undefined │ 0.02  │ true  │
+│ 8       │ 'S-08' │ 'SCREEN'   │ 13.48  │ 1.5    │ 0.67   │ undefined │ undefined │ undefined │ 0.02  │ true  │
+│ 9       │ 'S-09' │ 'SCREEN'   │ 13.24  │ 1.33   │ 0.58   │ undefined │ undefined │ undefined │ 0.02  │ true  │
+│ 10      │ 'S-10' │ 'SCREEN'   │ 13.4   │ 1.47   │ 0.8    │ undefined │ undefined │ undefined │ 0.05  │ true  │
+│ 11      │ 'S-11' │ 'SCREEN'   │ 13.59  │ 1.35   │ 0.59   │ undefined │ undefined │ undefined │ 0.17  │ true  │
+│ 12      │ 'S-12' │ 'SCREEN'   │ 13.9   │ 1.61   │ 0.58   │ undefined │ undefined │ undefined │ 0.05  │ true  │
+│ 13      │ 'S-13' │ 'SCREEN'   │ 13.09  │ 1.4    │ 0.54   │ undefined │ undefined │ undefined │ 0.07  │ true  │
+│ 14      │ 'S-14' │ 'SCREEN'   │ 13.47  │ 1.36   │ 0.84   │ undefined │ undefined │ undefined │ 0.11  │ true  │
+│ 15      │ 'S-15' │ 'SCREEN'   │ 14.01  │ 1.46   │ 0.51   │ undefined │ undefined │ undefined │ 0.01  │ true  │
+│ 16      │ 'S-16' │ 'SCREEN'   │ 13.38  │ 1.53   │ 0.7    │ undefined │ undefined │ undefined │ 0.03  │ true  │
+│ 17      │ 'C-01' │ 'CLASSIFY' │ 5.93   │ 0.79   │ 3.04   │ 14.14     │ 5.46      │ 2.55      │ 1.48  │ true  │
+│ 18      │ 'C-02' │ 'CLASSIFY' │ 5.88   │ 0.97   │ 3.23   │ 13.92     │ 5.42      │ 2.45      │ 1.69  │ true  │
+│ 19      │ 'C-03' │ 'CLASSIFY' │ 5.85   │ 0.92   │ 3.16   │ 14.15     │ 5.27      │ 2.34      │ 1.57  │ true  │
+│ 20      │ 'C-04' │ 'CLASSIFY' │ 5.92   │ 0.99   │ 3.11   │ 14.2      │ 5.34      │ 2.39      │ 1.68  │ true  │
+└─────────┴────────┴────────────┴────────┴────────┴────────┴───────────┴───────────┴───────────┴───────┴───────┘
+SEMUA 21 PELAT LULUS verifikasi simulasi
+exit=0

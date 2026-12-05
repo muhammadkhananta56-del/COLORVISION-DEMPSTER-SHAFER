@@ -1,0 +1,140 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+/// Referensi ilmiah yang mendasari parameter BPA.
+model Reference {
+  id       Int     @id @default(autoincrement())
+  key      String  @unique
+  citation String
+  doi      String?
+  url      String?
+  note     String?
+}
+
+/// Anggota frame of discernment (Θ).
+model Category {
+  id          Int     @id @default(autoincrement())
+  code        String  @unique
+  name        String
+  description String
+  sortOrder   Int     @default(0)
+  active      Boolean @default(true)
+}
+
+/// Evidence = satu kelompok pemeriksaan (bukan satu pelat).
+model Evidence {
+  id                Int       @id @default(autoincrement())
+  code              String    @unique
+  name              String
+  description       String
+  kind              String // SCREENING | CLASSIFICATION
+  requires          String? // contoh: "E1:POSITIVE"
+  sensitivity       Float?
+  specificity       Float?
+  accuracy          Float?
+  reliability       Float
+  reliabilityMethod String // YOUDEN | ACCURACY | MANUAL
+  calibration       String // LITERATURE | PROVISIONAL | UNCALIBRATED
+  referenceKeys     String    @default("[]")
+  sortOrder         Int       @default(0)
+  active            Boolean   @default(true)
+  outcomes          Outcome[]
+  plates            Plate[]
+}
+
+/// Aturan + bobot: hasil evidence -> himpunan fokal.
+model Outcome {
+  id          Int      @id @default(autoincrement())
+  evidenceId  Int
+  evidence    Evidence @relation(fields: [evidenceId], references: [id], onDelete: Cascade)
+  code        String
+  label       String
+  description String
+  minErrors   Int?
+  maxErrors   Int?
+  focalSet    String // JSON array kode kategori, atau ["*"] untuk Θ
+  weight      Float    @default(1)
+  sortOrder   Int      @default(0)
+
+  @@unique([evidenceId, code])
+}
+
+model Plate {
+  id           Int      @id @default(autoincrement())
+  code         String   @unique
+  evidenceId   Int
+  evidence     Evidence @relation(fields: [evidenceId], references: [id], onDelete: Cascade)
+  role         String // CONTROL | SCREEN | CLASSIFY
+  seed         Int
+  normalAnswer String
+  protanAnswer String?
+  deutanAnswer String?
+  options      String // JSON array
+  design       String // JSON parameter desain pelat
+  sortOrder    Int      @default(0)
+  active       Boolean  @default(true)
+  answers      Answer[]
+}
+
+model Examination {
+  id             Int       @id @default(autoincrement())
+  code           String    @unique
+  name           String
+  age            Int
+  gender         String
+  familyHistory  String
+  status         String    @default("IN_PROGRESS") // IN_PROGRESS | COMPLETED | INVALID
+  createdAt      DateTime  @default(now())
+  finishedAt     DateTime?
+  conclusionCode String?
+  conclusionText String?
+  topBelief      Float?
+  resultJson     String?
+  engineVersion  String?
+  answers        Answer[]
+}
+
+model Answer {
+  id         Int         @id @default(autoincrement())
+  examId     Int
+  exam       Examination @relation(fields: [examId], references: [id], onDelete: Cascade)
+  plateId    Int
+  plate      Plate       @relation(fields: [plateId], references: [id], onDelete: Cascade)
+  answer     String
+  pattern    String // NORMAL | PROTAN | DEUTAN | OTHER
+  correct    Boolean
+  responseMs Int
+  createdAt  DateTime    @default(now())
+
+  @@unique([examId, plateId])
+}
+
+model Admin {
+  id           Int      @id @default(autoincrement())
+  username     String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+}
+
+model Setting {
+  key         String @id
+  value       String
+  description String
+}
+
+model ValidationCase {
+  id          Int    @id @default(autoincrement())
+  code        String @unique
+  title       String
+  description String
+  frame       String
+  evidences   String
+  expected    String
+  sortOrder   Int    @default(0)
+}
